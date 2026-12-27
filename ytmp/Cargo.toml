@@ -1,0 +1,23 @@
+[package]
+name = "ytmp"
+version = "1.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["ico", "jpeg", "png", "webp"] }
+sha2 = "0.10"
+zip = { version = "2.4", default-features = false, features = ["deflate-flate2","deflate"] }
+rfd = { version = "0.15", default-features = false }
+arboard = { version = "3", default-features = false }
+url = "2"
+tempfile = "3"
+ureq = {version = "2.12", default-features=false, features=["native-tls"]}
+
+[profile.release]
+opt-level = "s"
+debug = false
+strip = true
+panic = "abort"
+
