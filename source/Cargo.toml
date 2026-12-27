@@ -1,0 +1,13 @@
+[package]
+name = "ytmp-worker"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "worker"
+path = "src/worker.rs"
+
+[profile.release]
+opt-level = 2
+strip = "symbols"
